@@ -1,0 +1,16 @@
+MI AGENDA DE FISIOTERAPIA — PROTOTIPO
+
+Incluye:
+- Agenda semanal de lunes a sábado, mañana y tarde, en intervalos de 45 minutos.
+- Fichas básicas de pacientes: nombre, edad, teléfono y observaciones.
+- Citas puntuales o fijas semanales.
+- Estados: programada, asistió, no asistió, canceló y reprogramó.
+- Historial trimestral.
+- Exportar e importar copia de seguridad JSON.
+- Diseño adaptable a Android.
+
+IMPORTANTE:
+Esta es una primera versión de prueba, no una app Android APK. Para instalarla como PWA en Android necesita publicarse en un alojamiento HTTPS y abrirse en Chrome para elegir "Añadir a pantalla de inicio" / "Instalar".
+Los datos se guardan en el almacenamiento local del navegador de ese dispositivo. Si borras los datos del navegador, puedes perderlos: descarga copias periódicamente.
+No uses datos reales de pacientes hasta completar pruebas y revisar seguridad, privacidad y copias de respaldo.
+La agenda está vacía; no se cargaron nombres de las fotografías.
