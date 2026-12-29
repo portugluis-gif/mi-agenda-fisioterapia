@@ -3,8 +3,8 @@
   "short_name": "Mi agenda",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#f4f6f2",
-  "theme_color": "#243b35",
+  "background_color": "#f3f7ff",
+  "theme_color": "#155eef",
   "description": "Agenda personal de fisioterapia",
   "icons": [
     {
