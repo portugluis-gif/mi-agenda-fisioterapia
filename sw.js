@@ -1,4 +1,4 @@
-const CACHE_NAME = "mi-agenda-fisioterapia-v4";
+const CACHE_NAME = "mi-agenda-fisioterapia-v5";
 const APP_FILES = [
   "./",
   "./index.html",
